@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Interface para repositório (DIP e ISP - Interface Segregation)
+ * Interface para repositório
  */
 interface TaskRepositoryInterface
 {

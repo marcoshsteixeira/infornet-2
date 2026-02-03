@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Interface para validação de dados (DIP - Dependency Inversion Principle)
+ * Interface para validação de dados
  */
 interface ValidatorInterface
 {

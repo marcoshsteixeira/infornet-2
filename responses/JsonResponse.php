@@ -1,9 +1,9 @@
 <?php
 
-require_once 'ResponseInterface.php';
+require_once './interfaces/ResponseInterface.php';
 
 /**
- * Classe para gerenciar respostas JSON (SRP)
+ * Classe para gerenciar respostas JSON
  * Responsabilidade: Apenas formatar e enviar respostas HTTP
  */
 class JsonResponse implements ResponseInterface

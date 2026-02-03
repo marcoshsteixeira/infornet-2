@@ -1,9 +1,9 @@
 <?php
 
-require_once 'TaskRepositoryInterface.php';
+require_once './interfaces/TaskRepositoryInterface.php';
 
 /**
- * Repositório de tarefas (SRP)
+ * Repositório de tarefas
  * Responsabilidade: Apenas gerenciar persistência de tarefas
  */
 class TaskRepository implements TaskRepositoryInterface

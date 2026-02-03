@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Interface para sanitização (DIP)
+ * Interface para sanitização
  */
 interface SanitizerInterface
 {

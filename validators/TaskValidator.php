@@ -1,9 +1,9 @@
 <?php
 
-require_once 'ValidatorInterface.php';
+require_once './interfaces/ValidatorInterface.php';
 
 /**
- * Validador de tarefas (SRP - Single Responsibility Principle)
+ * Validador de tarefas
  * Responsabilidade: Apenas validar dados de tarefas
  */
 class TaskValidator implements ValidatorInterface

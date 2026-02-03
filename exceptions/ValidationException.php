@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Exceção customizada para validação (Clean Code - Exceções significativas)
+ * Exceção customizada para validação
  */
 class ValidationException extends Exception
 {

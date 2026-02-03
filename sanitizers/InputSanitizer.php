@@ -3,7 +3,7 @@
 require_once 'SanitizerInterface.php';
 
 /**
- * Sanitizador de inputs (SRP)
+ * Sanitizador de inputs
  * Responsabilidade: Apenas limpar e sanitizar dados
  */
 class InputSanitizer implements SanitizerInterface

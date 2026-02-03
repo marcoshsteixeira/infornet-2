@@ -1,7 +1,7 @@
 <?php
 
 /**
- * Interface para resposta HTTP (DIP e ISP)
+ * Interface para resposta HTTP
  */
 interface ResponseInterface
 {

@@ -1,12 +1,12 @@
 <?php
 
-require_once 'ValidatorInterface.php';
-require_once 'SanitizerInterface.php';
-require_once 'TaskRepositoryInterface.php';
-require_once 'ValidationException.php';
+require_once './interfaces/ValidatorInterface.php';
+require_once './interfaces/SanitizerInterface.php';
+require_once './interfaces/TaskRepositoryInterface.php';
+require_once './exceptions/ValidationException.php';
 
 /**
- * Service para lógica de negócio (SRP)
+ * Service para lógica de negócio
  * Responsabilidade: Orquestrar a criação de tarefas
  */
 class TaskService
